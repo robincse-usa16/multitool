@@ -1,0 +1,11 @@
+.card {
+    background: #222;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .card:hover {
+    background: #444;
+  }

@@ -1,6 +1,6 @@
 import React from 'react'
 
-function ImageCompressor() {
+function PdfSplit() {
   return (
     <div>
       
@@ -8,4 +8,4 @@ function ImageCompressor() {
   )
 }
 
-export default ImageCompressor
+export default PdfSplit

@@ -1,10 +1,13 @@
-import React from 'react'
+import "./ToolCard.css"
+import { Link } from "react-router-dom"
 
-function ToolCard() {
+function ToolCard({ tool }) {
   return (
-    <div>
-      
-    </div>
+    <Link to={tool.path || "/"}>
+      <div className="card">
+        <h3>{tool.name}</h3>
+      </div>
+    </Link>
   )
 }
 
